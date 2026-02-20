@@ -2,7 +2,7 @@
 
 This repository contains an **OCI Function written in Python** (`func.py`) that **copies FinOps FOCUS billing reports** from the Oracle-managed reporting bucket into a bucket **you own**.
 
-This README is a step-by-step, copy/paste friendly tutorial targeted at engineers who will:
+This README is a step-by-step, copy/paste friendly tutorial to:
 
 1. Provision an **OCI Compute instance (Oracle Linux)** to act as a build/deploy workstation (a “jump box”).
 2. Install the required tooling (**OCI CLI, Fn CLI, Podman**).
