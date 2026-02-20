@@ -1,0 +1,28 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+*.log
+
+# Virtual environments
+.venv/
+venv/
+
+# Local config / secrets
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.der
+
+# OCI CLI config
+.oci/
+
+# Build artifacts
+dist/
+build/
+
+# Fn / OCI local state (if created in repo)
+.fn/
+
